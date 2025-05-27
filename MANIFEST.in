@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include stock_opname_application *.css
+recursive-include stock_opname_application *.csv
+recursive-include stock_opname_application *.html
+recursive-include stock_opname_application *.ico
+recursive-include stock_opname_application *.js
+recursive-include stock_opname_application *.json
+recursive-include stock_opname_application *.md
+recursive-include stock_opname_application *.png
+recursive-include stock_opname_application *.py
+recursive-include stock_opname_application *.svg
+recursive-include stock_opname_application *.txt
+recursive-exclude stock_opname_application *.pyc
